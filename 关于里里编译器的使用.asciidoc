@@ -1,0 +1,16 @@
+
+http://ghosthacking.webcrow.jp/satorist/satorist.html[原教程]
+
+此页面为参考原教程以及针对中文里里用户进行修改而形成的帮助文档
+satorist更新版本后基本上可以用来写中文人格啦!
+
+首先是下载地址 ：https://wikiwiki.jp/satolist/%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95#gd778a18[点我跳转]
+可以下载自带人格的范例包，也可以单独下载编译器。
+
+下载后请解压缩。
+
+解压后启动编译器，最初弹出的对话框image::http://ghosthacking.webcrow.jp/satorist/ss1.PNG[选择]
+需要用户选择平时惯用的模式。
+两种模式都可以尝试一下，选择自己比较顺手的编辑模式即可。
+
+接下来
